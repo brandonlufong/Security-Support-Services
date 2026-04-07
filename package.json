@@ -1,0 +1,58 @@
+{
+  "name": "security-services-website",
+  "version": "1.0.0",
+  "description": "A dynamic and responsive website for a security services company.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "security",
+    "services",
+    "responsive",
+    "website"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@sanity/client": "^6.29.0",
+    "axios": "^1.9.0",
+    "bootstrap": "^5.3.7",
+    "i18next": "^25.1.1",
+    "i18next-browser-languagedetector": "^8.1.0",
+    "react": "^17.0.2",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^17.0.2",
+    "react-i18next": "^15.5.1",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^5.2.0",
+    "react-scripts": "^5.0.1",
+    "react-slick": "^0.30.3",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^11.2.8"
+  },
+  "homepage": "http://3sss.cm",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.0",
+    "css-loader": "^7.1.2",
+    "react-refresh": "^0.17.0",
+    "source-map-loader": "^5.0.0",
+    "style-loader": "^4.0.0",
+    "webpack-dev-server": "^5.2.1"
+  }
+}
